@@ -1,6 +1,6 @@
 # SellerSlip — Free Client-Side Shipping Label Cropper, PDF Toolkit & Seller Utilities
 
-**[SellerSlip](https://sellerslip.com/)** is a free, zero-login web toolkit built for e-commerce sellers and everyday PDF/image workflows. Unlike server-based tools that upload customer invoices and shipping addresses to remote clouds, SellerSlip runs **100% locally inside your browser** using **Rust compiled to WebAssembly (WASM)** and client-side PDF/Canvas engines.
+**[SellerSlip](https://sellerslip.com/)** is a free, zero-login web toolkit built for e-commerce sellers and everyday PDF/image workflows. Unlike server-based tools that upload customer invoices and shipping addresses to remote clouds, SellerSlip runs **100% locally inside your browser** for instant, private document and image processing.
 
 Every file you process stays strictly on your device—no sign-ups, no watermarks, no daily limits, and no server storage.
 
@@ -9,7 +9,7 @@ Every file you process stays strictly on your device—no sign-ups, no watermark
 ## Why SellerSlip? (Real Capabilities)
 
 - **100% Browser-Based Privacy:** Customer names, phone numbers, GST invoices, and AWBs never leave your machine. Read more on the [SellerSlip Privacy Architecture](https://sellerslip.com/privacy).
-- **High-Speed Rust + WebAssembly Core:** Runs PDF merging, coordinate parsing, sorting, and thermal layout generation inside a dedicated background Web Worker so the interface stays responsive even on heavy batches.
+- **Fast Local Processing Engine:** Handles bulk PDF merging, coordinate extraction, SKU/courier sorting, and thermal layout generation directly on your device so the interface stays smooth even on large batches.
 - **203 DPI Vector Thermal Output:** Preserves crisp native PDF vector barcodes and sharp text for `4×6` and `4×2` thermal label printers as well as A4 multi-label sheets with dashed cutting guides.
 - **Duplicate AWB Guard & Smart Sorting:** Automatically detects repeated AWBs across multi-PDF batches (excluding duplicates by default with one-click review/override) and sorts manifests cleanly before dispatch.
 
@@ -55,7 +55,7 @@ Make pricing and courier decisions accurately with zero spreadsheets:
 Fast, private document tools processed completely in your browser:
 
 - **[Visual PDF & Shipping Label Cropper](https://sellerslip.com/shipping-cropper):** Drag-and-drop interactive crop box with 8 resize handles, 3×3 alignment grid, zoom controls (`70%–200%`), page navigation, and quick region presets. Export as **1:1 Exact Selection**, **4×6 Thermal Roll**, **A4 4-per-Sheet**, or **A4 2-per-Sheet**.
-- **[Merge PDF Online](https://sellerslip.com/pdf-label-merge):** Combine unlimited PDFs in **File Order** mode (accelerated by Rust WebAssembly) or switch to **Reorder Pages** mode to visually rearrange thumbnails, rotate individual pages 90°, and delete unwanted pages before merging.
+- **[Merge PDF Online](https://sellerslip.com/pdf-label-merge):** Combine unlimited PDFs quickly in **File Order** mode or switch to **Reorder Pages** mode to visually rearrange thumbnails, rotate individual pages 90°, and delete unwanted pages before merging.
 - **[Split & Extract PDF Pages](https://sellerslip.com/split-pdf):** Extract single pages, custom ranges (`1-3, 5-2`), open-ended ranges (`1-`, `-4`), or use one-click presets (**Page 1**, **First Half**, **Odd Pages**, **Even Pages**).
 - **[Rotate PDF](https://sellerslip.com/rotate-pdf):** Rotate all PDF pages by **90° Clockwise**, **180° Flip**, or **90° Counter-Clockwise (270°)** with a live page preview.
 - **[Multiple Pages Per Sheet (N-Up PDF)](https://sellerslip.com/pages-per-sheet):** Arrange **2**, **4**, or **6 PDF pages per A4 sheet** with clean dashed cutting lines.
